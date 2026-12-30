@@ -5,7 +5,7 @@
 Pre-final-year B.E. Artificial Intelligence & Machine Learning student at **Bapuji Institute of Engineering and Technology (BIET), Davangere** (2024–2028, CGPA: 8.03/10). I build end-to-end ML systems—from dataset curation and model distillation to FastAPI backends, React & TypeScript interfaces, cloud message queues, and automated test suites.
 
 Davangere, Karnataka, India · `madhuprasadr1@gmail.com` · [LinkedIn](https://www.linkedin.com/in/madhu-prasad-r-8339a5359)
-Portfolio : (https://madhuprasadr1.github.io/madhu-prasad-portfolio/)
+[Portfolio](https://madhuprasadr1.github.io/madhu-prasad-portfolio/)
 ---
 
 ## Featured Projects
