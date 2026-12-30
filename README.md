@@ -2,10 +2,10 @@
 
 **AI & Machine Learning Engineer | Computer Vision, LLMs & Full-Stack ML Systems**
 
-Pre-final-year B.E. Artificial Intelligence & Machine Learning student at **Bapuji Institute of Engineering and Technology (BIET), Davangere** (2024–2028, **CGPA: 8.03/10**). I build end-to-end ML systems—from dataset curation and model distillation to FastAPI backends, React & TypeScript interfaces, cloud message queues, and automated test suites.
+Pre-final-year B.E. Artificial Intelligence & Machine Learning student at **Bapuji Institute of Engineering and Technology (BIET), Davangere** (2024–2028, CGPA: 8.03/10). I build end-to-end ML systems—from dataset curation and model distillation to FastAPI backends, React & TypeScript interfaces, cloud message queues, and automated test suites.
 
-Davangere, Karnataka, India · `4bd24ai074@bietdvg.edu` · [LinkedIn](https://www.linkedin.com/in/madhu-prasad-r-8339a5359)
-
+Davangere, Karnataka, India · `madhuprasadr1@gmail.com` · [LinkedIn](https://www.linkedin.com/in/madhu-prasad-r-8339a5359)
+Portfolio : (https://madhuprasadr1.github.io/madhu-prasad-portfolio/)
 ---
 
 ## Featured Projects
@@ -23,11 +23,11 @@ Davangere, Karnataka, India · `4bd24ai074@bietdvg.edu` · [LinkedIn](https://ww
 
 ## Technical Stack
 
-- **Languages:** `Python` · `TypeScript` · `JavaScript` · `SQL` · `MATLAB` · `C`
+- **Languages:** `Python` 
 - **AI, ML & Computer Vision:** `PyTorch` · `TensorFlow` · `Ultralytics YOLO26` · `ONNX Runtime` · `OpenCV` · `LightGBM` · `scikit-learn` · `Isolation Forest` · `BoT-SORT` · `Grad-CAM` · `3D U-Net`
 - **GenAI, NLP & Security:** `RAG` · `LLM Orchestration (Gemini / OpenAI / Local SLM)` · `Microsoft Presidio` · `spaCy NER` · `RapidOCR` · `AES-256-GCM` · `RBAC`
 - **Backend, Web & Data:** `FastAPI` · `REST APIs` · `WebSockets` · `React` · `Vite` · `Tailwind CSS` · `SQLAlchemy` · `PostgreSQL` · `Redis` · `SQLite` · `PyDeck` · `NIfTI`
-- **Cloud & Engineering:** `AWS (EC2, SQS, CloudWatch, STS)` · `Azure` · `GCP` · `Docker` · `Simulink / Stateflow` · `Git` · `Pytest` · `Unittest`
+- **Cloud & Engineering:** `AWS (EC2, SQS, CloudWatch, STS)` · `Azure` · `GCP` · `Docker` · `Simulink / Stateflow` · `Git` · `Pytest` 
 
 ---
 
